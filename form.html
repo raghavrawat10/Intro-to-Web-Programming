@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Fill Form</title>
+</head>
+<body>
+    
+    <h1 align="center"><b><span style="background-color:Red">Student Registration</span></b></h1>
+    <hr>
+    <form action="index.php" method="post">
+       <label for="USERNAME">USERNAME: </label>
+       <input type="text" id="USERNAME" required><br><br>
+
+       <label for="PASSWORD">PASSWORD:</label>
+       <input type="password" id="PASSWORD" required maxlength="15" placeholder="max length 15 char">
+
+       <br><br>
+       <label for="D.O.B">Date of Birth</label>
+       <input type="date" id="D.O.B" required>
+        
+       <br><br><label for="Semester">College Semester</label>
+       <input type="number" id="Semester"min="1" max="8">
+        
+     <br><br><label for="title">Title:</label>
+       <label for="Mr.">Mr.</label>
+       <input type="radio" id="Mr." name="title">
+       <label for="Ms.">Ms.</label>
+       <input type="radio" id="Ms." name="title">
+       <label for="Mrs.">Mrs.</label>
+       <input type="radio" id="Mrs." name="title">
+       <label for="Dr.">Dr.</label>
+       <input type="radio" id="Dr." name="title">
+
+
+       <br><br> <input type="reset"><input type="submit">
+    </form>
+</body>
+</html>
